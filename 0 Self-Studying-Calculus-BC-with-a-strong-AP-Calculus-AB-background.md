@@ -18,15 +18,15 @@ In each Big Idea section, the following is listed:
 The table below summarizes Essential Knowledge concepts necessary to do well on the BC exam. 
 Use this chart to guide what is needed to be studied. 
 
-| Big Idea       | What you need to know for Calculus BC                                                                                | Source                    | Lesson Link |
-|----------------|----------------------------------------------------------------------------------------------------------------------|---------------------------|-------------|
-| 1: Limits      | If you studied Calculus AB, generally nothing more is needed for Calculus BC. If understanding is shaky, revisit it. | -                         |             |
-| 2: Derivatives | Finding derivatives of polar, real-valued, and parametric equations.                                                 | Exam Description pg 13-xx | -           |
-| =               | Meaning of First and Second Derivatives of Polar Equation.                                       |           | -    | -     |
-| =               | Using derivatives of parametric and vector-valued functions to understand the determining characteristics of a moving particle. |     |           |     |
-| =               | For differential equations, Euler's method provides a procedure for approximating a solution or a point on a solution curve.    |     |           |
-| 3: Integrals   |                                                                                                         | Exam Description pg 13-xx |             | 
-| 4: Series      | Everything in the course description.                                                                   | Exam Description pg 21-23 |             |
+| Big Idea       | What you need to know for Calculus BC                                                                                           | Source                    |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------|---------------------------|
+| 1: Limits      | If you studied Calculus AB, generally nothing more is needed for Calculus BC. If understanding is shaky, revisit it.            | N/A                       |
+| 2: Derivatives | [Finding derivatives of polar, real-valued, and parametric equations.](2.1-Polar-Parameteric-Vector)                                                            | Exam Description pg 14    |
+| =              | [Meaning of First and Second Derivatives of Polar Equation.](2.2-First-Second-Derivative-Polar)                                                                      | Exam Desc pg 14           |
+| =              | [Using derivatives of parametric and vector-valued functions to understand the determining characteristics of a moving particle.](2.3-Applications-Parametric-Vector-Derivatives) | Exam Desc pg 15           |
+| =              | [For differential equations, Euler's method provides a procedure for approximating a solution or a point on a solution curve.](2.4-Finding-Solutions-to-Differential-Equations-using-Eulers-Method)    | Exam Desc pg 16           |
+| 3: Integrals   |                                                                                                                                 | Exam Description pg 13-xx |
+| 4: Series      | Everything in the course description.                                                                                           | Exam Description pg 21-23 |
 
 
 [[img/find-essential-bc-outline.png]]

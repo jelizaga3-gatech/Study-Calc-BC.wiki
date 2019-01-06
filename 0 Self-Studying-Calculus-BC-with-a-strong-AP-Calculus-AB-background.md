@@ -30,7 +30,7 @@ Use this chart to guide what is needed to be studied.
 |                |                                                                                                                                 |     |                           |             |     |     |
 
 
-[[img/find-essential-bc-outline.png)]]
+[[img/find-essential-bc-outline.png]]
 FIGURE. Green box identifies location of BC Concepts to Study. Source: [Exam Description Pdf](https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf) 
 
 ## How do I use this to prepare for the exam and learn Calculus? 
